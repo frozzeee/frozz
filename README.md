@@ -1,5 +1,5 @@
 # Github-profile-GIF
-Гейon the page.
+Гей on the page.
 
 # Usage
 Clone the repo and run it on a live server with adding all the information about yourself that has to be displayed.
